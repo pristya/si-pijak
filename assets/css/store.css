@@ -1,0 +1,10 @@
+.card-body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100px; /* Sesuaikan tinggi jika diperlukan */
+}
+
+.button-center {
+	padding: 10px 20px;
+}
